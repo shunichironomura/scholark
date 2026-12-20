@@ -26,7 +26,7 @@ jobs:
           docker compose build
 
       - name: Setup Vite+
-        uses: voidzero-dev/setup-vp@v1.22.0
+        uses: voidzero-dev/setup-vp@v1.22.1
         with:
           working-directory: frontend
           cache: true
